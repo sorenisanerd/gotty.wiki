@@ -1,7 +1,3 @@
-## From release page
-
-You can download the latest stable binary file from the [Releases](https://github.com/sorenisanerd/gotty/releases) page. Note that the release marked `Pre-release` is built for testing purpose, which can include unstable or breaking changes. Download a release marked [Latest release](https://github.com/sorenisanerd/gotty/releases/latest) for a stable build.
-
 ## Homebrew
 
 GoTTY is can be installed with Homebrew:
